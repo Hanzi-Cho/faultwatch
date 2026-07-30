@@ -1,0 +1,9 @@
+{
+  "locale": "en-US",
+  "audience": "driver",
+  "finding": {
+    "findingCode": "rapid_leak_suspected",
+    "severity": "warning",
+    "confidence": 0.91
+  }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaultWatch IVI</string>
+    <string name="home_architecture">Architecture</string>
+    <string name="home_contracts">Contracts</string>
+    <string name="home_ai_summary">AI Summary</string>
+    <string name="home_roadmap">Roadmap</string>
+    <string name="home_vehicle">Vehicle Signals</string>
+    <string name="ai_summary_line">Front-left tire pressure is falling too fast to blame on cold weather alone.</string>
+</resources>

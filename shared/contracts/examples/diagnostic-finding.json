@@ -1,0 +1,13 @@
+{
+  "signalGroup": "tire_pressure",
+  "findingCode": "rapid_leak_suspected",
+  "severity": "warning",
+  "confidence": 0.91,
+  "evidence": {
+    "wheelPosition": "front_left",
+    "pressureDropRatePsiPer30s": -8.0,
+    "outsideTemperatureC": 2.0,
+    "temperatureCorrelation": "low"
+  },
+  "recommendedAction": "inspect_soon"
+}
